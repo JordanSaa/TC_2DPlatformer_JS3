@@ -1,0 +1,598 @@
+fileFormatVersion: 2
+guid: c7c8e9518130e374fb5c6bfdb2e0dbfc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2615840852254565258
+    second: inventory-grid-transparent-3_0
+  - first:
+      213: 7789250404434864375
+    second: inventory-grid-transparent-3_1
+  - first:
+      213: 8352445078217858200
+    second: inventory-grid-transparent-3_2
+  - first:
+      213: -6557530872254389280
+    second: inventory-grid-transparent-3_3
+  - first:
+      213: 3624339974411221140
+    second: inventory-grid-transparent-3_4
+  - first:
+      213: 4185167594820022466
+    second: inventory-grid-transparent-3_5
+  - first:
+      213: 7839171287726764290
+    second: inventory-grid-transparent-3_6
+  - first:
+      213: 3069116514572181838
+    second: inventory-grid-transparent-3_7
+  - first:
+      213: -3985580016891178367
+    second: inventory-grid-transparent-3_8
+  - first:
+      213: -4546318157257738125
+    second: inventory-grid-transparent-3_9
+  - first:
+      213: -8952943465025830855
+    second: inventory-grid-transparent-3_10
+  - first:
+      213: -3146954631140752815
+    second: inventory-grid-transparent-3_11
+  - first:
+      213: 7903931496706933970
+    second: inventory-grid-transparent-3_12
+  - first:
+      213: -151015005289109044
+    second: inventory-grid-transparent-3_13
+  - first:
+      213: -2199945793041167912
+    second: inventory-grid-transparent-3_14
+  - first:
+      213: 2898681453067165741
+    second: inventory-grid-transparent-3_15
+  - first:
+      213: 5833692155282531599
+    second: inventory-grid-transparent-3_16
+  - first:
+      213: 7452853640105068229
+    second: inventory-grid-transparent-3_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: inventory-grid-transparent-3_0
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 227
+        width: 258
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c596caa9aa2bbd0800000000000000
+      internalID: -2615840852254565258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventory-grid-transparent-3_1
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 204
+        width: 12
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f868ee39f9f81c60800000000000000
+      internalID: 7789250404434864375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventory-grid-transparent-3_2
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 232
+        width: 199
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c9225ab88d9e370800000000000000
+      internalID: 8352445078217858200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventory-grid-transparent-3_3
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 84
+        width: 35
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3ae9b3a68fef4a0800000000000000
+      internalID: -6557530872254389280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventory-grid-transparent-3_4
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 142
+        width: 55
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4987700110e3c4230800000000000000
+      internalID: 3624339974411221140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventory-grid-transparent-3_5
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 79
+        width: 14
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c039b6e0c3b41a30800000000000000
+      internalID: 4185167594820022466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventory-grid-transparent-3_6
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 174
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2013562a0c45acc60800000000000000
+      internalID: 7839171287726764290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventory-grid-transparent-3_7
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 174
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e412c598531b79a20800000000000000
+      internalID: 3069116514572181838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventory-grid-transparent-3_8
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 174
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1825e45571060b8c0800000000000000
+      internalID: -3985580016891178367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventory-grid-transparent-3_9
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 174
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3787eb039bb38e0c0800000000000000
+      internalID: -4546318157257738125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventory-grid-transparent-3_10
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 174
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9300bf07a51c0c380800000000000000
+      internalID: -8952943465025830855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventory-grid-transparent-3_11
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 42
+        width: 255
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152c59eaf65c354d0800000000000000
+      internalID: -3146954631140752815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventory-grid-transparent-3_12
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 114
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d40d36c1d760bd60800000000000000
+      internalID: 7903931496706933970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventory-grid-transparent-3_13
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 114
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc92dfd17ac77edf0800000000000000
+      internalID: -151015005289109044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventory-grid-transparent-3_14
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 114
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d98aa005f83871e0800000000000000
+      internalID: -2199945793041167912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventory-grid-transparent-3_15
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 43
+        width: 217
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20e4177c6f2a3820800000000000000
+      internalID: 2898681453067165741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventory-grid-transparent-3_16
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 114
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0529946b1075f050800000000000000
+      internalID: 5833692155282531599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventory-grid-transparent-3_17
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 114
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6807516eadd6760800000000000000
+      internalID: 7452853640105068229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      inventory-grid-transparent-3_0: -2615840852254565258
+      inventory-grid-transparent-3_1: 7789250404434864375
+      inventory-grid-transparent-3_10: -8952943465025830855
+      inventory-grid-transparent-3_11: -3146954631140752815
+      inventory-grid-transparent-3_12: 7903931496706933970
+      inventory-grid-transparent-3_13: -151015005289109044
+      inventory-grid-transparent-3_14: -2199945793041167912
+      inventory-grid-transparent-3_15: 2898681453067165741
+      inventory-grid-transparent-3_16: 5833692155282531599
+      inventory-grid-transparent-3_17: 7452853640105068229
+      inventory-grid-transparent-3_2: 8352445078217858200
+      inventory-grid-transparent-3_3: -6557530872254389280
+      inventory-grid-transparent-3_4: 3624339974411221140
+      inventory-grid-transparent-3_5: 4185167594820022466
+      inventory-grid-transparent-3_6: 7839171287726764290
+      inventory-grid-transparent-3_7: 3069116514572181838
+      inventory-grid-transparent-3_8: -3985580016891178367
+      inventory-grid-transparent-3_9: -4546318157257738125
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
