@@ -14,7 +14,7 @@ public int m_Value = 1;
 
             if (scoreManager != null)
             {
-                scoreManager.AddScore(1);
+                scoreManager.AddScore(m_Value);
             }
 
             // Destroy the coin when touched so it disappears
