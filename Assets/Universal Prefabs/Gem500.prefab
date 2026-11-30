@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 3710372307119313475}
   - component: {fileID: 7037153876351029747}
   - component: {fileID: 284716655350219002}
+  - component: {fileID: 3966700458446669356}
   m_Layer: 0
   m_Name: Gem500
   m_TagString: Untagged
@@ -139,3 +140,16 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.16, y: 0.16}
   m_EdgeRadius: 0
+--- !u!114 &3966700458446669356
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4487034617828335097}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 361ed54cfd6f3a64b8e1c99a2b1b6e0c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Coin
+  m_Value: 500
