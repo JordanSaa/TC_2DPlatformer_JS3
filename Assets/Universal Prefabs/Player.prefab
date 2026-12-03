@@ -74,7 +74,6 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &3952814811999708056
 SpriteRenderer:
-  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -93,8 +92,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -116,11 +113,9 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
+  m_SortingOrder: 21
   m_Sprite: {fileID: 3204480812468917802, guid: ffcf0832b3a6dc240968efd38868c50f, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -130,8 +125,8 @@ SpriteRenderer:
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
   m_SpriteSortPoint: 0
-  m_BlendShapeWeights: []
 --- !u!95 &7184624296794053187
 Animator:
   serializedVersion: 7
@@ -177,7 +172,7 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
@@ -250,11 +245,17 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 78b1306b3c2e7a4478df22d25b22fd5f, type: 3}
   - {fileID: 8300000, guid: bcfa418f482fb814ba73aa49fee07f76, type: 3}
   - {fileID: 8300000, guid: 31b5c6fa322e5b44da5a80704c7eb15e, type: 3}
+  - {fileID: 8300000, guid: 5cf9f6b8bbce1f7448b2b438308ec893, type: 3}
   m_StoneJump: {fileID: 8300000, guid: 67d2360c665c50844aafa3471ea97455, type: 3}
   m_StoneLand: {fileID: 8300000, guid: e40848d42f5fa7f4a9ba04d3e94aaeea, type: 3}
-  m_WoodSteps: []
-  m_WoodJump: {fileID: 0}
-  m_WoodLand: {fileID: 0}
+  m_WoodSteps:
+  - {fileID: 8300000, guid: 1dcaa285d73cf384db66e6721cad75a8, type: 3}
+  - {fileID: 8300000, guid: c8d88eb7ecde0984b930587028bfcad2, type: 3}
+  - {fileID: 8300000, guid: 51c4f6526dc2b3e4e9eb21979ee1ee79, type: 3}
+  - {fileID: 8300000, guid: 159df8ffb13ae584daa033f18cf9f6f6, type: 3}
+  - {fileID: 8300000, guid: a5c71714869326541bbb229d53647213, type: 3}
+  m_WoodJump: {fileID: 8300000, guid: 8a7d7bd4b69f1044f82317548aa5040f, type: 3}
+  m_WoodLand: {fileID: 8300000, guid: 79c0956e45e276d4ba6042aab8e47f86, type: 3}
   m_StepTime: 0.3
 --- !u!114 &7882059078663416293
 MonoBehaviour:
@@ -293,7 +294,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e93e5a8eefa15fc49ae59df9833fc7c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_HasSword: 0
+  m_HasSword: 1
   m_Damage: 25
   m_AttackRange: 1
   m_AttackCooldown: 0.5

@@ -13,7 +13,7 @@ using UnityEngine.SceneManagement;
 
     public void OpenSettings()
     {
-        SceneManager.LoadScene(5);
+        SceneManager.LoadScene(6);
     }
     public void QuitGame()
     {
